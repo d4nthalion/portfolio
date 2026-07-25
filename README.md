@@ -84,7 +84,21 @@ Square image recommended, at least 576×576.
 
 ## Deploy (Cloudflare Pages)
 
-- **Build command**: `pnpm build`
-- **Build output directory**: `dist`
+Deployed by direct upload from local — the project is **not** connected to Git,
+so pushing to GitHub does not publish anything.
+
+```bash
+pnpm run deploy:cf
+```
+
+That builds and uploads `dist/` to the `portfolio` Pages project.
+
+First time on a new machine:
+
+```bash
+npx wrangler login
+```
 
 No environment variables required — the site is fully static.
+
+Live: [danthalion.com](https://danthalion.com)
