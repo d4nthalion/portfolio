@@ -50,7 +50,7 @@ export const translations = {
       current: 'Current',
       nttRole: 'Rising Software Engineer',
       nttCompany: 'NTT DATA',
-      nttDate: 'March 2025 — Present',
+      nttDate: 'March 2026 — Present',
       nttDesc: 'Development and maintenance of backend services in Java within enterprise projects. Working with relational databases, REST APIs and cloud-deployed applications.',
       nttPoints: [
         'Backend development in Java and Spring Boot',
@@ -161,7 +161,7 @@ export const translations = {
       current: 'Actual',
       nttRole: 'Rising Software Engineer',
       nttCompany: 'NTT DATA',
-      nttDate: 'Marzo 2025 — Actualidad',
+      nttDate: 'Marzo 2026 — Actualidad',
       nttDesc: 'Desarrollo y mantenimiento de servicios backend en Java dentro de proyectos empresariales. Trabajo con bases de datos relacionales, APIs REST y aplicaciones desplegadas en cloud.',
       nttPoints: [
         'Desarrollo backend en Java y Spring Boot',

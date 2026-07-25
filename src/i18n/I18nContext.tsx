@@ -15,8 +15,8 @@ const STORAGE_KEY = 'portfolio_lang';
 function detectLang(): Lang {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (saved === 'en' || saved === 'es') return saved;
-  // Fall back to browser language, default English
-  return navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en';
+  // English by default; the visitor can switch and the choice is remembered
+  return 'en';
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {
