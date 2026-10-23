@@ -21,7 +21,7 @@ export const SKILLS: SkillGroup[] = [
   },
   {
     key: 'databases',
-    items: ['MySQL', 'Oracle', 'SQL', 'PL/SQL', 'Database design', 'Query optimisation'],
+    items: ['MySQL', 'Oracle', 'PostgreSQL', 'SQL', 'PL/SQL', 'Database design'],
   },
   {
     key: 'cloud',
@@ -29,12 +29,12 @@ export const SKILLS: SkillGroup[] = [
   },
   {
     key: 'tools',
-    items: ['Git', 'IntelliJ IDEA', 'Postman', 'Linux', 'Jira', 'Agile / Scrum'],
+    items: ['Git', 'VS Code', 'Postman', 'Linux', 'Jira', 'Agile / Scrum'],
   },
 ];
 
 export interface Project {
-  id: 'codepath' | 'portfolio';
+  id: 'medialog' | 'ebooks' | 'cinelocal' | 'misgastos' | 'codepath' | 'thirdsOverlay';
   tags: string[];
   repo?: string;
   live?: string;
@@ -43,6 +43,30 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'medialog',
+    tags: ['Java 21', 'Spring Boot', 'PostgreSQL', 'PL/pgSQL', 'React', 'TypeScript'],
+    repo: 'https://github.com/d4nthalion/medialog',
+    year: '2026',
+  },
+  {
+    id: 'ebooks',
+    tags: ['Java 21', 'Spring Boot', 'Spring Security', 'JavaScript'],
+    repo: 'https://github.com/d4nthalion/ebooks-app',
+    year: '2026',
+  },
+  {
+    id: 'cinelocal',
+    tags: ['Electron', 'JavaScript', 'Lua', 'mpv', 'Kotlin', 'TMDB API'],
+    repo: 'https://github.com/d4nthalion/cine-local',
+    year: '2026',
+  },
+  {
+    id: 'misgastos',
+    tags: ['Kotlin', 'Compose Multiplatform', 'Android', 'Google Apps Script'],
+    repo: 'https://github.com/d4nthalion/mis-gastos',
+    year: '2026',
+  },
+  {
     id: 'codepath',
     tags: ['React', 'TypeScript', 'Tailwind', 'Monaco', 'Groq API', 'Cloudflare'],
     repo: 'https://github.com/d4nthalion/code-path',
@@ -50,9 +74,9 @@ export const PROJECTS: Project[] = [
     year: '2026',
   },
   {
-    id: 'portfolio',
-    tags: ['React', 'TypeScript', 'Tailwind', 'Vite'],
-    repo: 'https://github.com/d4nthalion',
+    id: 'thirdsOverlay',
+    tags: ['Python', 'Tkinter', 'Win32 API'],
+    repo: 'https://github.com/d4nthalion/thirds-overlay',
     year: '2026',
   },
 ];

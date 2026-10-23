@@ -75,9 +75,9 @@ src/
 
 ## Profile photo
 
-Drop your photo at `public/profile.jpg`.
+The photo lives at `public/profile.jpg`. To change it, replace that file.
 
-Until then a placeholder (`public/profile.svg`) is shown automatically.
+If it is missing, a placeholder (`public/profile.svg`) is shown automatically.
 Square image recommended, at least 576×576.
 
 ---
